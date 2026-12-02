@@ -536,7 +536,8 @@
     <script type="module">
 
       import * as Coordinates from
-      "https://cantelope42.github.io/tempppppp/coordinates.js?3"
+      "./coordinates.min.js"
+      //"https://cantelope42.github.io/tempppppp/coordinates.js"
       //"https://srmcgann.github.io/Coordinates/coordinates.min.js?2"
 
       var rendererOptions = {
@@ -2140,7 +2141,7 @@
       var hasThrusters, corkscrew, endOfGame
       
       const Init = () => {
-        level = 4
+        level = 0
         endOfGame = false
         corkscrew = false
         level = Math.max(1,level)
@@ -4239,15 +4240,15 @@ USE THE ARROW KEYS TO ROTATE THE VIEW
                           x2 = x1 + vx
                           y2 = y1 + vy
                           z2 = z1 + vz
-                          shape.vertices[idx+0] = -x1
+                          shape.vertices[idx+0] = x1
                           shape.vertices[idx+1] = y1
                           shape.vertices[idx+2] = z1
                           if(((j/12|0)%3)){
-                            shape.vertices[idx+3] = -x2
+                            shape.vertices[idx+3] = x2
                             shape.vertices[idx+4] = y2
                             shape.vertices[idx+5] = z2
                           }else{
-                            shape.vertices[idx+3] = -x1
+                            shape.vertices[idx+3] = x1
                             shape.vertices[idx+4] = y1
                             shape.vertices[idx+5] = z1
                           }
@@ -4298,10 +4299,10 @@ USE THE ARROW KEYS TO ROTATE THE VIEW
                             var x2 = flightpath[idx2].x2
                             var y2 = flightpath[idx2].y2
                             var z2 = flightpath[idx2].z2
-                            shape.vertices[idx+0] = -x1
+                            shape.vertices[idx+0] = x1
                             shape.vertices[idx+1] = y1
                             shape.vertices[idx+2] = z1
-                            shape.vertices[idx+3] = -x2
+                            shape.vertices[idx+3] = x2
                             shape.vertices[idx+4] = y2
                             shape.vertices[idx+5] = z2
                           }
