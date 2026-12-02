@@ -223,10 +223,10 @@
         background-repeat: no-repeat;
       }
       .muteButton_muted{
-        background-image: url(https://srmcgann.github.io/holepunch3D/mute.png);
+        background-image: url(./mute.png);
       }
       .muteButton_unmuted{
-        background-image: url(https://srmcgann.github.io/holepunch3D/audio.png);
+        background-image: url(./audio.png);
       }
       #objectiveText{
         text-align: center;
@@ -559,17 +559,17 @@
       
       var refTexture = ''
       
-      var targetImgURL = 'https://srmcgann.github.io/holepunch3D/target.png'
-      var hp3dLogo = 'https://srmcgann.github.io/holepunch3D/hp3dLogo.png'
-      var arrowKeys = 'https://srmcgann.github.io/holepunch3D/arrowKeys.png'
-      var obstacleImg = 'https://srmcgann.github.io/holepunch3D/obstacle.png'
+      var targetImgURL = './target.png'
+      var hp3dLogo = './hp3dLogo.png'
+      var arrowKeys = './arrowKeys.png'
+      var obstacleImg = './obstacle.png'
       
       var showBackground = true
       var showCubeGrid = true
       var playbackSpeed = 2
       
       var goal = new Audio()
-      var url = 'https://srmcgann.github.io/holepunch3D/goal.ogg'
+      var url = './goal.ogg'
       await fetch(url).then(res=>res.blob()).then(data => {
         goal.loop = false
         goal.volume = 1
@@ -577,7 +577,7 @@
       })
 
       var increase = new Audio()
-      var url = 'https://srmcgann.github.io/holepunch3D/increase.mp3'
+      var url = './increase.mp3'
       await fetch(url).then(res=>res.blob()).then(data => {
         increase.loop = false
         increase.volume = .8
@@ -585,7 +585,7 @@
       })
 
       var missile = new Audio()
-      var url = 'https://srmcgann.github.io/holepunch3D/missile.wav'
+      var url = './missile.wav'
       await fetch(url).then(res=>res.blob()).then(data => {
         missile.loop = false
         missile.volume = .5
@@ -593,7 +593,7 @@
       })
 
       var alarm = new Audio()
-      var url = 'https://srmcgann.github.io/holepunch3D/alarm.mp3'
+      var url = './alarm.mp3'
       await fetch(url).then(res=>res.blob()).then(data => {
         alarm.loop = false
         alarm.volume = .25
@@ -601,7 +601,7 @@
       })
 
       var engines = new Audio()
-      var url = 'https://srmcgann.github.io/holepunch3D/engines.mp3'
+      var url = './engines.mp3'
       await fetch(url).then(res=>res.blob()).then(data => {
         engines.loop = true
         engines.volume = .75
@@ -609,7 +609,7 @@
       })
 
       var splode = new Audio()
-      var url = 'https://srmcgann.github.io/holepunch3D/splode.mp3'
+      var url = './splode.mp3'
       await fetch(url).then(res=>res.blob()).then(data => {
         splode.loop = false
         splode.volume = 1
@@ -617,7 +617,7 @@
       })
 
       var splode2 = new Audio()
-      var url = 'https://srmcgann.github.io/holepunch3D/splode2.mp3'
+      var url = './splode2.mp3'
       await fetch(url).then(res=>res.blob()).then(data => {
         splode2.loop = false
         splode2.volume = .25
@@ -625,7 +625,7 @@
       })
 
       var decrease = new Audio()
-      var url = 'https://srmcgann.github.io/holepunch3D/decrease.mp3'
+      var url = './decrease.mp3'
       await fetch(url).then(res=>res.blob()).then(data => {
         decrease.loop = false
         decrease.volume = .8
@@ -633,7 +633,7 @@
       })
 
       var destroy = new Audio()
-      var url = 'https://srmcgann.github.io/holepunch3D/destroy.mp3'
+      var url = './destroy.mp3'
       await fetch(url).then(res=>res.blob()).then(data => {
         destroy.loop = false
         destroy.volume = 1
@@ -641,7 +641,7 @@
       })
 
       var misclick = new Audio()
-      var url = 'https://srmcgann.github.io/holepunch3D/misclick.mp3'
+      var url = './misclick.mp3'
       await fetch(url).then(res=>res.blob()).then(data => {
         misclick.loop = false
         misclick.volume = .8
@@ -649,7 +649,7 @@
       })
 
       var strum = new Audio()
-      var url = 'https://srmcgann.github.io/holepunch3D/strum.mp3'
+      var url = './strum.mp3'
       await fetch(url).then(res=>res.blob()).then(data => {
         strum.loop = false
         strum.volume = .8
@@ -657,20 +657,20 @@
       })
 
       /*var mutedIcon = new Image()
-      var url = 'https://srmcgann.github.io/holepunch3D/mute.png'
+      var url = './mute.png'
       await fetch(url).then(res=>res.blob()).then(data => {
         mutedIcon.src = URL.createObjectURL(data)
       })
       
       var audioIcon = new Image()
-      var url = 'https://srmcgann.github.io/holepunch3D/audio.png'
+      var url = './audio.png'
       await fetch(url).then(res=>res.blob()).then(data => {
         audioIcon.src = URL.createObjectURL(data)
       })
       */
       
       var HUD = new Image()
-      var url = 'https://srmcgann.github.io/holepunch3D/HUD.png'
+      var url = './HUD.png'
       await fetch(url).then(res=>res.blob()).then(data => {
         HUD.src = URL.createObjectURL(data)
       })
@@ -682,37 +682,37 @@
       })
       
       var HUD_dead = new Image()
-      var url = 'https://srmcgann.github.io/holepunch3D/HUD_red.png'
+      var url = './HUD_red.png'
       await fetch(url).then(res=>res.blob()).then(data => {
         HUD_dead.src = URL.createObjectURL(data)
       })
       
       var victoryScreen = new Image()
-      var url = 'https://srmcgann.github.io/holepunch3D/victory.png'
+      var url = './victory.png'
       await fetch(url).then(res=>res.blob()).then(data => {
         victoryScreen.src = URL.createObjectURL(data)
       })
       
       var deathScreen = new Image()
-      var url = 'https://srmcgann.github.io/holepunch3D/deathScreen.jpg'
+      var url = './deathScreen.jpg'
       await fetch(url).then(res=>res.blob()).then(data => {
         deathScreen.src = URL.createObjectURL(data)
       })
       
       var decButton = new Image()
-      var url = 'https://srmcgann.github.io/holepunch3D/decButton.png'
+      var url = './decButton.png'
       await fetch(url).then(res=>res.blob()).then(data => {
         decButton.src = URL.createObjectURL(data)
       })
       
       var incButton = new Image()
-      var url = 'https://srmcgann.github.io/holepunch3D/incButton.png'
+      var url = './incButton.png'
       await fetch(url).then(res=>res.blob()).then(data => {
         incButton.src = URL.createObjectURL(data)
       })
       
       var delButton = new Image()
-      var url = 'https://srmcgann.github.io/holepunch3D/delete.png'
+      var url = './delete.png'
       await fetch(url).then(res=>res.blob()).then(data => {
         delButton.src = URL.createObjectURL(data)
       })
@@ -1084,7 +1084,7 @@
       })
       var geoOptions = {
         shapeType: 'icosahedron',
-        //url: 'https://srmcgann.github.io/holepunch3D/geosphere_uvs.obj?3',
+        //url: './geosphere_uvs.obj?3',
         map: 'https://srmcgann.github.io/Coordinates/resources/earth_with_clouds_animated_lowres.mp4',
         //equirectangular: false,
         name: 'planet',
@@ -1121,8 +1121,8 @@
       })
       var geoOptions = {
         shapeType: 'obj',
-        url: 'https://srmcgann.github.io/holepunch3D/maze2.obj',
-        map: 'https://srmcgann.github.io/holepunch3D/maze2.png',
+        url: './maze2.obj',
+        map: './maze2.png',
         name: 'maze',
 
         alpha: .9,
@@ -1164,8 +1164,8 @@
       })
       var geoOptions = {
         shapeType: 'obj',
-        url: 'https://srmcgann.github.io/holepunch3D/maze4.obj',
-        map: 'https://srmcgann.github.io/holepunch3D/maze4.png',
+        url: './maze4.obj',
+        map: './maze4.png',
         name: 'maze',
 
         alpha: .9,
@@ -1208,8 +1208,8 @@
       var geoOptions = {
         shapeType: 'obj',
         name: 'maze',
-        url: 'https://srmcgann.github.io/holepunch3D/level11.obj',
-        map: 'https://srmcgann.github.io/holepunch3D/level11.png',
+        url: './level11.obj',
+        map: './level11.png',
         //subs: 0,
         //averageNormals: false,
         scaleX: 100,
@@ -1253,7 +1253,7 @@
         shapeType: 'cube',
         name: 'obstacle',
         //map: 'https://srmcgann.github.io/Coordinates/resources/nebugrid_po2.jpg',
-        //url: 'https://srmcgann.github.io/holepunch3D/torus_knot_lowpoly.obj',
+        //url: './torus_knot_lowpoly.obj',
         //size: 110,
         subs: 0,
         averageNormals: false,
@@ -1296,8 +1296,8 @@
       })
       var geoOptions = {
         shapeType: 'obj',
-        url: 'https://srmcgann.github.io/holepunch3D/debrisField.obj',
-        map: 'https://srmcgann.github.io/holepunch3D/debrisField.png',
+        url: './debrisField.obj',
+        map: './debrisField.png',
 
         scaleX: 33,
         scaleY: 33,
@@ -1337,8 +1337,8 @@
       })
       var geoOptions = {
         shapeType: 'obj',
-        url: 'https://srmcgann.github.io/holepunch3D/maze5.obj',
-        map: 'https://srmcgann.github.io/holepunch3D/maze5.png',
+        url: './maze5.obj',
+        map: './maze5.png',
 
         scaleX: 45,
         scaleY: 60,
@@ -1377,8 +1377,8 @@
       })
       var geoOptions = {
         shapeType: 'obj',
-        url: 'https://srmcgann.github.io/holepunch3D/level10.obj',
-        map: 'https://srmcgann.github.io/holepunch3D/level10.png',
+        url: './level10.obj',
+        map: './level10.png',
 
         scaleX: 120,
         scaleY: 120,
@@ -1408,8 +1408,8 @@
         //sphereize: .5,
         //averageNormals: true,
         size: 1.5,
-        url: 'https://srmcgann.github.io/holepunch3D/cubeGrid.obj',
-        map: 'https://srmcgann.github.io/holepunch3D/cubegrid.png',
+        url: './cubeGrid.obj',
+        map: './cubegrid.png',
         //map: 'https://srmcgann.github.io/Coordinates/resources/rd1_po2.png',
         //scaleUVX: 4,
         //scaleUVY: 4,
@@ -1432,8 +1432,8 @@
       var cbSize = 1
       var geoOptions = {
         shapeType: 'obj',
-        url: 'https://srmcgann.github.io/holepunch3D/axis_marker_with_spatial_references.obj?2',
-        //map: 'https://srmcgann.github.io/holepunch3D/axisMarker.png',
+        url: './axis_marker_with_spatial_references.obj?2',
+        //map: './axisMarker.png',
         name: 'axis marker',
         colorMix: 0,
         scaleX: boundingBoxSize/2,
@@ -1710,8 +1710,8 @@
       
       var geoOptions = {
         shapeType: 'obj',
-        url: 'https://srmcgann.github.io/holepunch3D/ship.obj?2',
-        map: 'https://srmcgann.github.io/holepunch3D/ship.png',
+        url: './ship.obj?2',
+        map: './ship.png',
         name: 'ship',
         rotationMode: 2,
         scaleX: 1,
@@ -1727,7 +1727,7 @@
       var blackholeVerts
       var geoOptions = {
         shapeType: 'rect',
-        map: 'https://srmcgann.github.io/holepunch3D/blackhole_new.png',
+        map: './blackhole_new.png',
         name: 'blackhole',
         alpha: .9,
         disableDepthTest: true,
@@ -1768,7 +1768,7 @@
       var misplacedVerts, misplacedShape
       var geoOptions = {
         shapeType: 'sprite',
-        map: 'https://srmcgann.github.io/holepunch3D/misplaced.png?2',
+        map: './misplaced.png?2',
         name: 'misplaced',
         disableDepthTest: true,
         scaleY: -1,
@@ -3038,7 +3038,7 @@ USE THE ARROW KEYS TO ROTATE THE VIEW
 <span
   style="color: #0f4; font-size: 1.5em;">DON'T GET BLOCKED<br>TIMING MATTERS!
 <img
-           src="https://srmcgann.github.io/holepunch3D/level4.png"
+           src="./level4.png"
            class="objImg"
            style="width:443px;margin-top:15px;"
           /></span>
@@ -3090,7 +3090,7 @@ USE THE ARROW KEYS TO ROTATE THE VIEW
   style="color: #0f4; font-size: 1.5em;">NAVIGATE THE PASSAGE
 
 <img
-           src="https://srmcgann.github.io/holepunch3D/maze_example1.png"
+           src="./maze_example1.png"
            class="objImg"
            style="width:443px;margin-top:-15px;"
           /></span>
@@ -3141,7 +3141,7 @@ USE THE ARROW KEYS TO ROTATE THE VIEW
   style="color: #0f4; font-size: 1.5em;">SOME PASSAGES ARE NOT DIRECT
 
 <img
-           src="https://srmcgann.github.io/holepunch3D/maze_example2.png"
+           src="./maze_example2.png"
            class="objImg"
            style="width:443px;margin-top:-15px;"
           /></span>
@@ -3199,7 +3199,7 @@ USE THE ARROW KEYS TO ROTATE THE VIEW
   style="color: #0f4; font-size: 1.5em;">YOUR THRUSTERS ARE OFFLINE<br>YOU MUST USE GRAVITY FOR PROPULSION
 
 <!--<img
-           src="https://srmcgann.github.io/holepunch3D/maze_example2.png"
+           src="./maze_example2.png"
            class="objImg"
            style="width:443px;margin-top:-15px;"
           />--></span>
@@ -3256,7 +3256,7 @@ USE THE ARROW KEYS TO ROTATE THE VIEW
   NAVIGATE THE DEBRIS FIELD.....
 
 <!--<img
-           src="https://srmcgann.github.io/holepunch3D/maze_example2.png"
+           src="./maze_example2.png"
            class="objImg"
            style="width:443px;margin-top:-15px;"
           />--></span>
@@ -3310,7 +3310,7 @@ USE THE ARROW KEYS TO ROTATE THE VIEW
   style="color: #0f4; font-size: 1.5em;">NAVIGATE THROUGH THE MAZE
 
 <!--<img
-           src="https://srmcgann.github.io/holepunch3D/maze_example2.png"
+           src="./maze_example2.png"
            class="objImg"
            style="width:443px;margin-top:-15px;"
           />--></span>
@@ -3363,7 +3363,7 @@ USE THE ARROW KEYS TO ROTATE THE VIEW
   style="color: #0f4; font-size: 1.5em;">NAVIGATE THROUGH THE MAZE
 
 <!--<img
-           src="https://srmcgann.github.io/holepunch3D/maze_example2.png"
+           src="./maze_example2.png"
            class="objImg"
            style="width:443px;margin-top:-15px;"
           />--></span>
@@ -3416,7 +3416,7 @@ USE THE ARROW KEYS TO ROTATE THE VIEW
   style="color: #0f4; font-size: 1.5em;">NAVIGATE THROUGH THE MAZE
 
 <!--<img
-           src="https://srmcgann.github.io/holepunch3D/maze_example2.png"
+           src="./maze_example2.png"
            class="objImg"
            style="width:443px;margin-top:-15px;"
           />--></span>
