@@ -53,7 +53,7 @@ const Renderer = async options => {
     options: {
       alpha                   : true,
       antialias               : false,
-      desynchronized          : true,
+      desynchronized          : false,
       premultipliedAlpha      : false,
       preserveDrawingBuffer   : true,
     }
